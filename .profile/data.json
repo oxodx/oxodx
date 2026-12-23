@@ -1,0 +1,461 @@
+{
+ "key": "c64942c2",
+ "stars": 24,
+ "contributions": 1615,
+ "repos": 23,
+ "followers": 4,
+ "languages": [
+  [
+   "QML",
+   2132437
+  ],
+  [
+   "Java",
+   753703
+  ],
+  [
+   "C++",
+   752094
+  ],
+  [
+   "Vim Snippet",
+   534891
+  ],
+  [
+   "Python",
+   366845
+  ],
+  [
+   "Nix",
+   199934
+  ],
+  [
+   "Lua",
+   95375
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 53,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 145,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 33,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 48,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 13,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 21,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 23,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 12
+ },
+ "pins": [
+  {
+   "name": "oxod.nl",
+   "url": "https://github.com/oxodx/oxod.nl",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "portfolio"
+   ]
+  },
+  {
+   "name": "x",
+   "url": "https://github.com/oxodx/x",
+   "text": "oxod's experimental packages",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": [
+    "go",
+    "monorepo",
+    "tools"
+   ]
+  },
+  {
+   "name": "oxmines",
+   "url": "https://github.com/oxodx/oxmines",
+   "text": "A simple plugin for box-mining/prison servers.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": [
+    "minecraft"
+   ]
+  },
+  {
+   "name": "totk-decomp",
+   "url": "https://github.com/oxodx/totk-decomp",
+   "text": "",
+   "fork": false,
+   "stars": 5,
+   "language": "Python",
+   "topics": [
+    "decompilation"
+   ]
+  },
+  {
+   "name": "gpkg",
+   "url": "https://github.com/oxodx/gpkg",
+   "text": "a source-based package manager for linux.",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "nvim",
+   "url": "https://github.com/oxodx/nvim",
+   "text": "oxod's neovim configuration.",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": [
+    "neovim",
+    "neovim-config",
+    "neovim-configuration"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "totk-decomp",
+   "url": "https://github.com/oxodx/totk-decomp",
+   "text": "",
+   "fork": false,
+   "stars": 5,
+   "language": "Python",
+   "topics": [
+    "decompilation"
+   ]
+  },
+  {
+   "name": "oxai",
+   "url": "https://github.com/oxodx/oxai",
+   "text": "AI chat companion using Ollama.",
+   "fork": false,
+   "stars": 3,
+   "language": "Java",
+   "topics": [
+    "minecraft-mod",
+    "minecraft"
+   ]
+  },
+  {
+   "name": "oxmines",
+   "url": "https://github.com/oxodx/oxmines",
+   "text": "A simple plugin for box-mining/prison servers.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": [
+    "minecraft"
+   ]
+  },
+  {
+   "name": "oxodx",
+   "url": "https://github.com/oxodx/oxodx",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nvim",
+   "url": "https://github.com/oxodx/nvim",
+   "text": "oxod's neovim configuration.",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": [
+    "neovim",
+    "neovim-config",
+    "neovim-configuration"
+   ]
+  },
+  {
+   "name": "gpkg",
+   "url": "https://github.com/oxodx/gpkg",
+   "text": "a source-based package manager for linux.",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "ViaForge",
+   "url": "https://github.com/oxodx/ViaForge",
+   "text": "Client-side ViaVersion implementation for MinecraftForge and NeoForge",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "NekoLauncher",
+   "url": "https://github.com/oxodx/NekoLauncher",
+   "text": "A modern minecraft launcher.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "launcher",
+    "minecraft"
+   ]
+  },
+  {
+   "name": "fdroid",
+   "url": "https://github.com/oxodx/fdroid",
+   "text": "Shared F-Droid repository for oxod Android apps",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "magister",
+   "url": "https://github.com/oxodx/magister",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "nix-config",
+   "url": "https://github.com/oxodx/nix-config",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": [
+    "niri",
+    "niri-dotfiles",
+    "nix-config",
+    "nix-flake",
+    "nix-flakes",
+    "nixos",
+    "nixos-configuration",
+    "unixporn"
+   ]
+  },
+  {
+   "name": "game-engine",
+   "url": "https://github.com/oxodx/game-engine",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "oxlib",
+   "url": "https://github.com/oxodx/oxlib",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": [
+    "minecraft"
+   ]
+  },
+  {
+   "name": "cppfetch",
+   "url": "https://github.com/oxodx/cppfetch",
+   "text": "A system fetch tool made in cpp",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "command-line",
+    "fetch",
+    "terminal"
+   ]
+  },
+  {
+   "name": "mochii",
+   "url": "https://github.com/oxodx/mochii",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "game-engine",
+    "game-development",
+    "gamedev",
+    "opensource"
+   ]
+  },
+  {
+   "name": "oxod.nl",
+   "url": "https://github.com/oxodx/oxod.nl",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "portfolio"
+   ]
+  },
+  {
+   "name": "x",
+   "url": "https://github.com/oxodx/x",
+   "text": "oxod's experimental packages",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": [
+    "go",
+    "monorepo",
+    "tools"
+   ]
+  },
+  {
+   "name": "ryan4yin_nix-config",
+   "url": "https://github.com/oxodx/ryan4yin_nix-config",
+   "text": "❄️ My nix config for both desktops(NixOS+macOS) and homelab servers(NixOS).",
+   "fork": true,
+   "stars": 0,
+   "language": "Nix",
+   "topics": []
+  },
+  {
+   "name": "pichvue",
+   "url": "https://github.com/oxodx/pichvue",
+   "text": "Pichu with Vue.js",
+   "fork": true,
+   "stars": 0,
+   "language": "Vue",
+   "topics": []
+  },
+  {
+   "name": "nixos-hardware",
+   "url": "https://github.com/oxodx/nixos-hardware",
+   "text": "A collection of NixOS modules covering hardware quirks.",
+   "fork": true,
+   "stars": 0,
+   "language": "Nix",
+   "topics": []
+  },
+  {
+   "name": "Athena",
+   "url": "https://github.com/oxodx/Athena",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "TrainMurderMystery",
+   "url": "https://github.com/oxodx/TrainMurderMystery",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "MemMeowMeow",
+   "url": "https://github.com/oxodx/MemMeowMeow",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
