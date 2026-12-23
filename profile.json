@@ -38,70 +38,17 @@
   },
   "about": {
     "title": "About me",
-    "items": [
-      {
-        "icon": "person",
-        "label": "Developer and designer"
-      },
-      {
-        "icon": "code",
-        "label": "Mostly frontend"
-      },
-      {
-        "icon": "palette",
-        "label": "Into Material Design"
-      }
-    ]
+    "items": []
   },
   "stack": {
     "title": "Tech stack",
-    "groups": [
-      {
-        "title": "Main",
-        "items": [
-          {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
-            "icon": "brand:python",
-            "label": "Python"
-          }
-        ]
-      },
-      {
-        "title": "Tools",
-        "items": [
-          {
-            "icon": "brand:git",
-            "label": "Git"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
-          }
-        ]
-      }
-    ]
+    "groups": []
   },
   "projects": {
     "source": "pinned",
-    "repos": [
-      "totk-decomp",
-      "oxai",
-      "oxmines",
-      "oxodx"
-    ],
+    "repos": [],
     "overrides": {},
-    "empty": "No description yet.",
+    "empty": "",
     "fork": "Fork"
   },
   "stats": {
