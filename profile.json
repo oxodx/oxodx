@@ -9,15 +9,15 @@
   "order": [
     "hero",
     "socials",
-    "stats",
-    "streak",
     "wave",
     "buttons"
   ],
   "hidden": [
     "about",
     "stack",
-    "projects"
+    "projects",
+    "stats",
+    "streak"
   ],
   "hero": {
     "greeting": "Hi, I'm",
