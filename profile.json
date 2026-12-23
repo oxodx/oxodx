@@ -2,16 +2,13 @@
   "version": 1,
   "login": "oxodx",
   "seed": "#44485F",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
-    "about",
-    "stack",
-    "projects",
     "stats",
     "streak",
     "wave",
@@ -19,7 +16,8 @@
   ],
   "hidden": [
     "about",
-    "stack"
+    "stack",
+    "projects"
   ],
   "hero": {
     "greeting": "Hi, I'm",
