@@ -1,14 +1,10 @@
 {
- "key": "39dec92b",
- "stars": 24,
- "contributions": 1620,
+ "key": "515961a2",
+ "stars": 25,
+ "contributions": 1621,
  "repos": 23,
  "followers": 4,
  "languages": [
-  [
-   "QML",
-   2132437
-  ],
   [
    "Java",
    753703
@@ -18,20 +14,24 @@
    752094
   ],
   [
-   "Vim Snippet",
-   534891
-  ],
-  [
    "Python",
-   366845
+   265733
   ],
   [
-   "Nix",
-   199934
+   "TypeScript",
+   75469
   ],
   [
    "Lua",
-   96953
+   72354
+  ],
+  [
+   "Go",
+   49809
+  ],
+  [
+   "C",
+   45977
   ]
  ],
  "days": [
@@ -131,16 +131,20 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 12
  },
  "pins": [
@@ -184,7 +188,7 @@
    "url": "https://github.com/oxodx/totk-decomp",
    "text": "",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Python",
    "topics": [
     "decompilation"
@@ -219,7 +223,7 @@
    "url": "https://github.com/oxodx/totk-decomp",
    "text": "",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Python",
    "topics": [
     "decompilation"
@@ -327,10 +331,8 @@
    "text": "",
    "fork": false,
    "stars": 1,
-   "language": "QML",
+   "language": null,
    "topics": [
-    "niri",
-    "niri-dotfiles",
     "nix-config",
     "nix-flake",
     "nix-flakes",
