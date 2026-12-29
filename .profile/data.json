@@ -1,7 +1,7 @@
 {
- "key": "7b3f56cc",
+ "key": "477b4d34",
  "stars": 25,
- "contributions": 1645,
+ "contributions": 1662,
  "repos": 23,
  "followers": 4,
  "languages": [
@@ -19,19 +19,19 @@
   ],
   [
    "Lua",
-   90387
+   90384
   ],
   [
    "TypeScript",
    75469
   ],
   [
-   "Go",
-   49809
+   "Nix",
+   56388
   ],
   [
-   "C",
-   45977
+   "Go",
+   49809
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 12,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 12
  },
  "pins": [
