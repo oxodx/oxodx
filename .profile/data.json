@@ -1,7 +1,7 @@
 {
- "key": "35339fe7",
+ "key": "bcad97f9",
  "stars": 25,
- "contributions": 1682,
+ "contributions": 1683,
  "repos": 23,
  "followers": 4,
  "languages": [
@@ -22,12 +22,12 @@
    90384
   ],
   [
-   "TypeScript",
-   75469
+   "Nix",
+   81580
   ],
   [
-   "Nix",
-   63326
+   "TypeScript",
+   75469
   ],
   [
    "Go",
@@ -126,11 +126,15 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 13,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
